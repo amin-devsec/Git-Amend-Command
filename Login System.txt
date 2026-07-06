@@ -1,0 +1,3 @@
+This is just for learning purpose 
+to learn about git amend 
+another line to amend 

@@ -1,0 +1,4 @@
+Amend in git is used to 
+if we do a little changes in our code or files and we want to merge or amend it into the recent commit 
+it will not generate another commit 
+it is useful if we do just a little changes 
